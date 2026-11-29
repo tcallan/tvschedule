@@ -1,7 +1,10 @@
 # This Week
 
-## Wednesday (2026-11-25)
-- The Lord of the Rings: The Rings of Power 3x7
+## Wednesday (2026-12-02)
+- NCIS 24x7
+
+## Thursday (2026-12-03)
+- Abbott Elementary 6x7
 
 # Currently Watching
 
@@ -17,11 +20,11 @@
 | Star Trek: Prodigy | 2024-07-01 | ? |
 | Star Trek: Strange New Worlds | 2026-09-24 | ? |
 | Ted Lasso | 2026-10-06 | ? |
-| The Lord of the Rings: The Rings of Power | 2026-11-18 | 2026-11-25 |
+| The Lord of the Rings: The Rings of Power | 2026-11-24 | ? |
 | The Orville | 2022-08-04 | ? |
 | The Ready Room | 2024-12-19 | ? |
 | The Rookie | 2026-05-04 | 2027-01-06 |
 | The Wheel of Time | 2025-04-17 | ? |
 | Whose Line Is It Anyway? | 2024-11-01 | ? |
 
-[Last Week](20261115.md)
+[Last Week](20261122.md)
