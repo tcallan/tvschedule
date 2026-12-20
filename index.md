@@ -1,7 +1,7 @@
 # This Week
 
-## Tuesday (2026-12-15)
-- Only Murders in the Building 6x3
+## Tuesday (2026-12-22)
+- Only Murders in the Building 6x5
 
 # Currently Watching
 
@@ -12,7 +12,7 @@
 | Moon Knight | 2022-05-04 | ? |
 | Ms. Marvel | 2022-07-13 | ? |
 | NCIS | 2026-12-08 | 2027-01-12 |
-| Only Murders in the Building | 2026-12-08 | 2026-12-15 |
+| Only Murders in the Building | 2026-12-15 | 2026-12-22 |
 | She-Hulk: Attorney at Law | 2022-10-13 | ? |
 | Star Trek: Prodigy | 2024-07-01 | ? |
 | Star Trek: Strange New Worlds | 2026-09-24 | ? |
@@ -24,4 +24,4 @@
 | The Wheel of Time | 2025-04-17 | ? |
 | Whose Line Is It Anyway? | 2024-11-01 | ? |
 
-[Last Week](20261206.md)
+[Last Week](20261213.md)
